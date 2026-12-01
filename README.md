@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Offensive%20Collective&fontSize=62&fontColor=ffffff&animation=twinkling" width="100%" alt="header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Offensive%20Collective&fontSize=70&fontColor=ffffff&animation=twinkling" width="100%" alt="header banner"/>
 
 <p align="center"><strong>Offensive security tooling · Red team tradecraft · AI-assisted pentesting research</strong><br/>For authorised engagements only.</p>
 
