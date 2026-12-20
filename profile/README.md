@@ -52,11 +52,7 @@
 
 ## News and community
 
-Release notes, roadmap and support run through our Telegram channel:
-
-<p align="center">
-  <a href="https://t.me/Artex_Reloaded"><img src="https://img.shields.io/badge/Join%20the%20channel-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-</p>
+Release notes, roadmap and support run through our [Telegram channel](https://t.me/Artex_Reloaded).
 
 For anything else (security reports, collaboration, licensing): **offensivecollective@protonmail.com**
 
@@ -74,7 +70,6 @@ For anything else (security reports, collaboration, licensing): **offensivecolle
 ## Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
