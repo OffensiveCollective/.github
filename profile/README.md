@@ -1,11 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Offensive%20Collective&fontSize=70&fontColor=ffffff&animation=twinkling" width="100%" alt="header banner"/>
-
-<p align="center"><strong>Offensive security tooling · Red team tradecraft · AI-assisted pentesting research</strong><br/>For authorised engagements only.</p>
+<img src="https://offensivecollective-capsule-render.vercel.app/header.svg" width="100%" alt="Offensive Collective — Red Team and penetration testing"/>
 
 <p align="center">
-  <a href="mailto:offensivecollective@protonmail.com"><img src="https://img.shields.io/badge/Email-offensivecollective%40protonmail.com-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
-  <a href="https://t.me/Artex_Reloaded"><img src="https://img.shields.io/badge/Telegram-Artex__Reloaded-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="https://github.com/OffensiveCollective/ARTEX"><img src="https://img.shields.io/badge/ARTEX%20Reloaded-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="ARTEX"/></a>
+  <strong>We build open-source tools for authorized security assessments.</strong><br/>
+  Our work combines Red Team research, software engineering and AI-assisted testing.
+</p>
+
+<p align="center">
+  <a href="https://github.com/OffensiveCollective/ARTEX"><img src="https://img.shields.io/badge/ARTEX-871A2B?style=for-the-badge&logo=github&logoColor=white" alt="ARTEX repository"/></a>
+  <a href="https://github.com/OffensiveCollective/ARTEX/blob/release/panel/README.md"><img src="https://img.shields.io/badge/Documentation-252830?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentation"/></a>
+  <a href="https://github.com/OffensiveCollective/ARTEX/blob/release/panel/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contribute-252830?style=for-the-badge&logo=git&logoColor=white" alt="Contribute"/></a>
 </p>
 
 ---
@@ -16,15 +19,15 @@
 <tr>
 <td width="33%" valign="top" align="center">
 <h3>Red Team</h3>
-<p>Adversary simulation, evasion and post-exploitation tradecraft.</p>
+<p>We simulate adversary behavior to test how well defenders detect and respond to threats.</p>
 </td>
 <td width="33%" valign="top" align="center">
 <h3>Tooling</h3>
-<p>Recon, exploitation and automation built for authorised testing.</p>
+<p>We maintain open-source software that helps teams document tests and review evidence.</p>
 </td>
 <td width="33%" valign="top" align="center">
-<h3>AI x Security</h3>
-<p>LLM-driven pentesting agents and adversarial ML research.</p>
+<h3>AI &amp; security</h3>
+<p>We study how auditors can check the accuracy of findings from AI agents.</p>
 </td>
 </tr>
 </table>
@@ -37,12 +40,12 @@
 <tr>
 <td width="100%" valign="top">
 <h3><a href="https://github.com/OffensiveCollective/ARTEX">ARTEX Reloaded</a></h3>
-<p>AI autonomous penetration testing system: Go backend, Next.js frontend, PostgreSQL. Actively maintained fork with multilingual documentation.</p>
+<p>ARTEX is an AI-assisted penetration testing platform. We maintain a <a href="https://github.com/OffensiveCollective/ARTEX/blob/release/panel/FORK.md">fork of RuoJi6/ARTEX</a> with documentation in English, Spanish, Portuguese and Chinese.</p>
 <p>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/status-active-brightgreen?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Go-252830?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Next.js-252830?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-252830?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <a href="https://github.com/OffensiveCollective/ARTEX/releases"><img src="https://img.shields.io/badge/Active-871A2B?style=flat-square" alt="Active development — view releases"/></a>
 </p>
 </td>
 </tr>
@@ -52,33 +55,38 @@
 
 ## News and community
 
-Release notes, roadmap and support run through our [Telegram channel](https://t.me/Artex_Reloaded).
+Read the [release notes](https://github.com/OffensiveCollective/ARTEX/releases) or join our Telegram channel for project updates and support.
 
-For anything else (security reports, collaboration, licensing): **offensivecollective@protonmail.com**
+For collaboration and licensing, email the team. To report a vulnerability, follow the [private reporting instructions](https://github.com/OffensiveCollective/ARTEX/blob/release/panel/SECURITY.md#reporting-a-vulnerability).
+
+<p align="center">
+  <a href="https://t.me/Artex_Reloaded"><img src="https://img.shields.io/badge/Telegram-871A2B?style=for-the-badge&logo=telegram&logoColor=white" alt="ARTEX Reloaded on Telegram"/></a>
+  <a href="mailto:offensivecollective@protonmail.com"><img src="https://img.shields.io/badge/Email-252830?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email Offensive Collective"/></a>
+</p>
 
 ---
 
 ## Principles
 
-- Authorised testing only. No exceptions.
-- Responsible disclosure: report privately first, give time to fix.
-- No tooling published for the purpose of harming third parties.
-- Credit upstream work honestly; forks stay forks.
+- Test only with explicit authorization and within the agreed scope.
+- Report vulnerabilities privately and give maintainers time to respond.
+- Never publish tools intended to harm others.
+- Credit upstream developers and document the history of our forks.
 
 ---
 
 ## Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-252830?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-252830?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Bash-252830?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Docker-252830?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Linux-252830?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
 </p>
 
 ---
 
-<p align="center"><sub>Offensive Collective · Spain · <a href="mailto:offensivecollective@protonmail.com">offensivecollective@protonmail.com</a> · <a href="https://t.me/Artex_Reloaded">t.me/Artex_Reloaded</a></sub></p>
+<p align="center"><sub>Offensive Collective · Spain · <a href="mailto:offensivecollective@protonmail.com">offensivecollective@protonmail.com</a></sub></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer" width="100%" alt="footer banner"/>
+<img src="https://offensivecollective-capsule-render.vercel.app/footer.svg" width="100%" alt=""/>
